@@ -1,0 +1,8 @@
+{
+  "name": "Scoreboard",
+  "version": "2.2.1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    { "chipFamily": "ESP32", "parts": [ { "path": "firmware.merged.bin", "offset": 0 } ] }
+  ]
+}
